@@ -1,0 +1,75 @@
+# .NET build output
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+node_modules/
+
+# IDE and user settings
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Runtime-local data
+*.log
+*.dmp
+*.hdmp
+WebView2Data/
+Starboard.settings.json
+settings.json
+settings.json.bak
+workspace.json
+workspace.json.bak
+saved-tabs.json
+saved-tabs.json.bak
+saved-tabs.json.tmp
+saved-commands.json
+saved-commands.json.bak
+saved-commands.json.tmp
+*.log.*
+*.sqlite
+*.sqlite3
+*.db
+*.pdb
+command-history.txt
+command-output.txt
+terminal-command.txt
+terminal-output.txt
+terminal-transcript.txt
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+credentials.json
+client_secret*.json
+service-account*.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.p8
+*.jks
+*.keystore
+*.kdbx
+.ssh/
+.aws/
+.azure/
+
+# Local agent records
+/.ai-orchestrator/
+/.hallmark/
+/.ai_*/
+/.codex/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

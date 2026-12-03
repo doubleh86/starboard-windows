@@ -1,0 +1,41 @@
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{cs,xaml,csproj,props,targets,sln,ps1}]
+end_of_line = crlf
+indent_style = space
+indent_size = 4
+
+[*.{md,json,js,mjs,css,html,sh,yml,yaml}]
+end_of_line = lf
+indent_style = space
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.cs]
+# Recommended reading margin, not a mandatory wrapping limit.
+max_line_length = 120
+csharp_new_line_before_open_brace = all
+csharp_prefer_braces = true:error
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_style_var_for_built_in_types = false:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_var_elsewhere = false:suggestion
+dotnet_style_require_accessibility_modifiers = for_non_interface_members:warning
+dotnet_style_readonly_field = true:warning
+dotnet_style_prefer_auto_properties = true:suggestion
+dotnet_style_prefer_collection_expression = when_types_loosely_match:suggestion
+dotnet_style_prefer_simplified_boolean_expressions = false:silent
+dotnet_diagnostic.IDE0011.severity = error
+# Roslyn's default initializer indentation conflicts with this repository's new-column alignment.
+# Check the repository convention with scripts/Test-CSharpAlignment.ps1 instead.
+dotnet_diagnostic.IDE0055.severity = none
+
+[*.xaml]
+indent_size = 4

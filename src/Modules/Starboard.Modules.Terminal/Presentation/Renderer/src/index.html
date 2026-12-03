@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Starboard terminal</title>
+    <link rel="stylesheet" href="./app.css" />
+  </head>
+  <body>
+    <header class="tab-strip">
+      <div
+        id="session-tabs"
+        class="tab-list"
+        role="tablist"
+        aria-label="Terminal 세션"
+      ></div>
+      <button
+        id="new-tab"
+        class="new-tab"
+        type="button"
+        aria-label="새 terminal 탭"
+        aria-haspopup="menu"
+        aria-expanded="false"
+        title="새 terminal 탭 (Ctrl+Shift+T)"
+      >
+        +
+      </button>
+      <div
+        id="panel-resize-zone"
+        class="tab-strip-spacer"
+        aria-hidden="true"
+        title="위아래로 끌어 패널 높이 조절"
+      ></div>
+      <button
+        id="saved-tabs"
+        class="saved-tabs"
+        type="button"
+        aria-label="저장한 탭 및 명령"
+        aria-haspopup="menu"
+        aria-expanded="false"
+        title="저장한 탭 및 명령"
+      >
+        ▾
+      </button>
+      <button id="dock-panel" class="dock-panel" type="button" title="작업표시줄에 붙이기" hidden>
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor">
+          <rect x="2.5" y="3.5" width="11" height="7" rx="1" />
+          <path d="M2 13.5h12" />
+        </svg>
+        도킹
+      </button>
+    </header>
+    <main
+      id="terminal-workspace"
+      class="terminal-workspace"
+      aria-label="Starboard terminal workspace"
+    ></main>
+    <script src="./app.js"></script>
+  </body>
+</html>
